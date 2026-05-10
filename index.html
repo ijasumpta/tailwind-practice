@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./CSS/output.css">
+    <link rel="stylesheet" href="./CSS/output.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+</head>
+<body>
+    
+     <h1 class="text-5xl text-red-500">My first tailwind </h1>
+ 
+    <div class="bg-blue-700  py-10 px-6 w-3/4 max-w-60 mx-auto hover:bg-black hover:translate-y-3 transition-all duration-500 rounded-lg shadow-3xl hover:scale-120 hover:rotate-30" >
+
+        <h2 class="font-bold capitalize text-white text-2xl italic tracking-wide text-center underline decoration-red-500/30 decoration-dotted decoration-5">Heading Text</h2>
+
+        <p class=" leading-4 text-xs text-white/70 ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi at voluptatum recusandae consequuntur doloribus eos deleniti vitae maxime, sed deserunt.</p>
+
+        <button class="bg-yellow-400  py-1 px-6 mx-4 rounded-xl cursor-pointer hover:text border hover:text-blue-400 ">Click Here</button>
+    </div> 
+
+
+    <div class="bg-blue-600 py-12 px-6 group ml-4">
+        <h2 class="font-extrabold text-white text-2xl group-hover:text-red-600 mb-4">
+            second heading
+        </h2>
+
+         <button class="bg-yellow-400  py-1 px-6 mx-4 rounded-xl cursor-pointer hover:text border ">Click Here</button>
+    </div>
+
+
+    <div class=" border py-12 px-6 m-4 group" >
+        <h2>third headind</h2>
+
+        <p class="hidden group-hover:block">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, dignissimos!</p>
+    </div>
+
+
+    <div class="border py-12 px-6 m-4 group">
+        <h2>Third heading</h2>
+        <p>
+            <span class="group-hover:text-red-600">Lorem ipsum dolor sit.</span>
+             <span class="group-hover:text-blue-600">Lorem ipsum dolor sit amet.</span>
+        </p>
+    </div> 
+
+    <section class="bg-red-500 min-h-60 py-15 px-4 group/parent">
+
+        <div class="grid grid-cols-3 gap-4 py-10 px-4 border-2 border-white group/child">
+
+        <div class="bg-white/90 text-black h-40 group-hover/parent:bg-blue-500 group-hover/parent:text-white">1</div>
+
+        <div class="bg-white/90 text-black h-40 group-hover/child:bg-yellow-400">2</div>
+
+        <div class="bg-white/90 text-black h-40">3</div>
+        </div>
+    </section> 
+
+<!-- Annimations -->
+      <button class="bg-blue-600 text-white w-8 h-8 rounded-full  fixed right-2 bottom-6 z-3 shadow-xl shadow-yellow-100/10 border border-white/30 animate-bounce">
+            <i class="fa-solid fa-angle-up"></i>
+      </button> 
+
+      <!-- How to create side bar  -->
+
+     <!-- <nav class="h-screen bg-yellow-400 w-50 fixed top-0 left-0 overflow-auto flex flex-col gap-3">
+        <h2 class="text-sm font-bold">Category</h2>
+        <aside class="">
+            <ul class="border-l border-black/50 ml-4 pl-3">
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+                <li><a href="">Order Now</a></li>
+            </ul>
+        </aside>
+     </nav> -->
+
+
+     <!-- custom annimation -->
+
+     <div class="w-16 h-16 bg-green-600 animate-turn"></div>
+
+     <!-- how to use flex -->
+
+   <div class="my-16 w-full bg-blue-700 text-black flex gap-4 py-8">
+
+       <div class="bg-yellow-400 h-40 w-33/100 flex justify-center items-center text-2xl">1</div>
+       <div class="bg-yellow-400 h-40 w-33/100 flex justify-center items-center text-2xl">2</div>
+       <div class="bg-yellow-400 h-40 w-33/100 flex justify-center items-center text-2xl">3</div>
+   </div>
+
+
+
+   <!-- Grid -->
+   <div class="my-16 w-full bg-blue-700 text-black py-8 grid grid-cols-3 gap-4">
+
+       <div class="bg-yellow-400 h-40  flex justify-center items-center text-2xl">1</div>
+       <div class="bg-yellow-400 h-40  flex justify-center items-center text-2xl">2</div>
+       <div class="bg-yellow-400 h-40 flex justify-center items-center text-2xl">3</div>
+   </div>
+
+   <div class="my-4 w-ful grid grid-cols-3 grid-rows-3 gap-3">
+
+    <div class="bg-blue-400 col-start-2 col-end-4 row-start-3 row-end-4">1</div>
+
+    <div class="bg-blue-400 col-start-2 col-end-3 row-start-2 row-end-3" >2</div>
+
+    <div class="bg-blue-400 col-start-3 col-end-4 row-start-1 row-end-3">3</div>
+
+    <div class="bg-blue-400 col-start-1 col-end-3 row-start-1 row-end-2">4</div>
+
+    <div class="bg-blue-400 col-start-1 col-end-2 row-start-2 row-end-4">5</div>
+   </div>
+
+
+</body>
+</html>
